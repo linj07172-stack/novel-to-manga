@@ -1,0 +1,45 @@
+name: 功能建议
+description: 新阶段能力、质检规则、排版或导出改进
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这个项目刻意把「生成质量」和「流程正确」分开：先说明你的建议属于哪一类。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 现在卡在哪
+      description: 具体场景，不要只说「效果不好」
+      placeholder: 长篇 30 章时，人物服装在第 12 章换季，目前只能逐个改 JSON。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望它怎么做
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 影响范围
+      options:
+        - 小说读取 / 解析
+        - 人物建档与一致性
+        - 剧情拆分 / 剧本 / 分镜
+        - 生图提示词
+        - 排版 / 气泡 / 中文
+        - 质检门禁
+        - 导出 / PDF
+        - CLI / 工程 / 文档
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: 平台约束
+      options:
+        - label: 该建议不要求把中文文字画进生图模型
+        - label: 该建议遵守即梦限制（提示词 ≤300 字、参考图 ≤5 张）

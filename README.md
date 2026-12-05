@@ -1,6 +1,11 @@
 # Novel to Manga
 
-> 仓库：<https://github.com/linj07172-stack/novel-to-manga> · 许可：MIT · 版本：v1.0.0
+[![CI](https://github.com/linj07172-stack/novel-to-manga/actions/workflows/ci.yml/badge.svg)](https://github.com/linj07172-stack/novel-to-manga/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/linj07172-stack/novel-to-manga?color=blue)](https://github.com/linj07172-stack/novel-to-manga/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-yellow.svg)](INSTALL.md)
+
+[English](README.en.md) · [安装](INSTALL.md) · [参与贡献](CONTRIBUTING.md) · [更新日志](CHANGELOG.md) · [测试报告](TEST_REPORT.md)
 
 把一部长篇小说做成 **A5 竖版、全彩、中文对白、左→右阅读的商业漫画书** 的 AI Skill 与制作工具链。
 
@@ -32,12 +37,22 @@
 ```text
 novel-to-manga/
 ├── SKILL.md                 # 给智能体的操作手册（≤500 行）
-├── README.md                # 本文件
+├── README.md                # 本文件（中文）
+├── README.en.md             # English
 ├── INSTALL.md               # 安装与排障
 ├── TEST_REPORT.md           # 实际测试结果与限制
+├── CONTRIBUTING.md          # 开发与提交约定
+├── CHANGELOG.md             # 版本记录
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+├── Makefile                 # make doctor / test / zip
 ├── LICENSE
 ├── VERSION
 ├── requirements-optional.txt
+├── .github/                 # CI、发布流程、Issue/PR 模板
+│   ├── workflows/ci.yml
+│   ├── workflows/release.yml
+│   └── ISSUE_TEMPLATE/
 ├── references/              # 按阶段读取的领域知识
 │   ├── platform-doubao.md
 │   ├── novel-analysis.md

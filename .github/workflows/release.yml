@@ -1,0 +1,49 @@
+name: Release
+
+# Pushing a tag like v1.0.0 builds the uploadable skill ZIP and publishes it.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install CJK font
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "Pillow>=10.0" "pypdf>=3.9"
+
+      # Never ship a tag that does not pass its own tests.
+      - name: Test
+        run: python -m unittest discover -s tests
+
+      # The platform requires a single top-level folder inside the ZIP, and
+      # git archive gives us exactly that without .git, caches or projects/.
+      - name: Build skill ZIP
+        run: |
+          OUT="$RUNNER_TEMP/novel-to-manga-${GITHUB_REF_NAME}.zip"
+          git archive --format=zip --prefix=novel-to-manga/ -o "$OUT" HEAD
+          echo "ZIP=$OUT" >> "$GITHUB_ENV"
+          unzip -l "$OUT" | tail -3
+          echo "files: $(unzip -Z1 "$OUT" | wc -l)"
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ env.ZIP }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true

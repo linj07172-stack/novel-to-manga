@@ -20,9 +20,22 @@ from ntm import ingest as ingest_mod  # noqa: E402
 from ntm import storyboard as storyboard_mod  # noqa: E402
 from ntm.layouts import rects_for  # noqa: E402
 from ntm.project import Project  # noqa: E402
-from ntm.util import read_json, write_json  # noqa: E402
+from ntm.util import FontManager, read_json, write_json  # noqa: E402
 
-FONT = "/system/fonts/NotoSansCJK-Regular.ttc"
+# Fonts are discovered the same way the CLI does (NTM_FONT, then well-known
+# Linux/macOS/Windows paths), so fixtures also run on CI instead of only on
+# the Android device this project was built on.
+_FONTS = FontManager()
+
+
+def fixture_font(size: int):
+    """CJK font for the demo fixtures, or None when this machine has none."""
+    if not _FONTS.available:
+        return None
+    try:
+        return _FONTS.font(size)
+    except Exception:
+        return None
 
 
 def run(*args: str, input_text: str | None = None, check: bool = True) -> subprocess.CompletedProcess:
@@ -94,7 +107,7 @@ def make_character(project: Project, cid: str, name: str, tier: str = "S",
     sheet.parent.mkdir(parents=True, exist_ok=True)
     img = Image.new("RGB", (900, 1200), "white")
     dr = ImageDraw.Draw(img)
-    font = ImageFont.truetype(FONT, 36, index=2) if Path(FONT).exists() else None
+    font = fixture_font(36)
     dr.rectangle((50, 80, 850, 1100), outline="#222", width=4)
     dr.ellipse((360, 220, 540, 400), fill="#f0d0bc", outline="#222", width=3)
     dr.rectangle((300, 400, 600, 900), fill="#243b66", outline="#222", width=3)
@@ -124,7 +137,7 @@ def make_art(project: Project, chapter: int, page: int, panel: dict[str, Any],
     dr.ellipse((w // 2 - 40, int(h * 0.42), w // 2 + 40, int(h * 0.42) + 80), fill=(225, 200, 185))
     dr.rectangle((w // 2 - 90, int(h * 0.55), w // 2 + 90, h), fill=(35, 50, 80))
     # Light "DEMO" mark: these are pipeline fixtures, not generated manga art.
-    font = ImageFont.truetype(FONT, 22, index=2) if Path(FONT).exists() else None
+    font = fixture_font(22)
     if font:
         dr.text((12, 10), "DEMO FIXTURE", font=font, fill=(230, 230, 230))
     img.save(dest)

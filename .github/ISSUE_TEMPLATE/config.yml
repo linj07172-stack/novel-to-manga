@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安装与排障
+    url: https://github.com/linj07172-stack/novel-to-manga/blob/main/INSTALL.md
+    about: 上传失败、字体缺失、PDF 打不开，先看这里
+  - name: 讨论区
+    url: https://github.com/linj07172-stack/novel-to-manga/discussions
+    about: 用法交流、流程设计、作品展示

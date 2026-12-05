@@ -1,0 +1,56 @@
+name: Bug 报告
+description: 命令报错、排版错乱、QC 误判、导出失败
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先跑一次 `python3 scripts/ntm.py doctor`，把输出贴到下面（删掉本地路径即可）。
+
+        **不要**贴 API key、小说原文、他人作品或生成的大图。
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 期望的结果 vs 实际的结果
+      placeholder: 运行 `render` 后第 2 页气泡压到人物脸上，期望自动避让。
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤
+      description: 能给出最小的命令序列最好
+      render: shell
+      placeholder: |
+        python3 scripts/ntm.py init ./projects/demo --title 测试
+        python3 scripts/ntm.py storyboard new ./projects/demo --chapter 1 --pages 2
+        python3 scripts/ntm.py render ./projects/demo --chapter 1 --page 2
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: doctor 输出
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: env
+    attributes:
+      label: 运行环境
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - Android (proot / Termux)
+        - 豆包工作伙伴
+        - 其他
+    validations:
+      required: true
