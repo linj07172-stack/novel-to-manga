@@ -1,0 +1,263 @@
+{
+  "chapter": 1,
+  "title": "雨夜",
+  "source_chapters": [
+    1,
+    2
+  ],
+  "summary": "林晚发现钥匙失踪，进入地下室，看见旧照片。",
+  "must_keep": [
+    "铜钥匙不见了",
+    "旧照片"
+  ],
+  "adaptation_notes": [],
+  "pages": [
+    {
+      "page": 1,
+      "type": "standard",
+      "layout": "tier_1_2",
+      "scene": "林家旧宅门口，夜，大雨",
+      "time": "夜",
+      "location": "lin_home",
+      "characters": [
+        "lin_wan"
+      ],
+      "panels": [
+        {
+          "id": "p01",
+          "shot": "wide",
+          "angle": "low",
+          "composition": "旧楼占上方，林晚在右下撑伞",
+          "action": "停在门前抬头",
+          "expression": "疲惫",
+          "characters": [
+            {
+              "id": "lin_wan",
+              "outfit": "rain_coat",
+              "expression": "疲惫"
+            }
+          ],
+          "dialogue": [],
+          "sfx": [
+            "哗——"
+          ],
+          "palette": "冷蓝雨夜+门廊暖黄",
+          "lighting": "街灯侧逆光",
+          "continuity": "首次建立旧宅；深红伞",
+          "art": "art/panels/ch001-p001-p01.png"
+        },
+        {
+          "id": "p02",
+          "shot": "close",
+          "angle": "eye",
+          "composition": "手部特写，钥匙串少了铜钥匙",
+          "action": "翻过钥匙串",
+          "expression": "警觉",
+          "characters": [
+            {
+              "id": "lin_wan",
+              "outfit": "rain_coat",
+              "expression": "警觉"
+            }
+          ],
+          "dialogue": [
+            {
+              "speaker": "lin_wan",
+              "text": "……铜钥匙呢？",
+              "kind": "speech",
+              "anchor": "tr",
+              "tail": [
+                0.62,
+                0.72
+              ]
+            }
+          ],
+          "sfx": [],
+          "palette": "冷灰+红钥匙扣",
+          "lighting": "门廊灯右上",
+          "continuity": "右手虎口浅疤可见",
+          "art": "art/panels/ch001-p001-p02.png"
+        },
+        {
+          "id": "p03",
+          "shot": "medium",
+          "angle": "high",
+          "composition": "她缩小在门廊，二楼黑窗占上缘",
+          "action": "推门，门缝里透出光",
+          "expression": "犹豫",
+          "characters": [
+            {
+              "id": "lin_wan",
+              "outfit": "rain_coat",
+              "expression": "犹豫"
+            }
+          ],
+          "dialogue": [
+            {
+              "speaker": "narrator",
+              "text": "母亲说过：别去地下室。",
+              "kind": "narration",
+              "anchor": "tl"
+            }
+          ],
+          "sfx": [
+            "吱——"
+          ],
+          "palette": "暗蓝+一线暖光",
+          "lighting": "门缝底光",
+          "continuity": "门廊灯在左，门在右",
+          "art": "art/panels/ch001-p001-p03.png"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "type": "standard",
+      "layout": "action_5",
+      "scene": "旧宅客厅到地下室楼梯，夜",
+      "time": "夜",
+      "location": "lin_home",
+      "characters": [
+        "lin_wan"
+      ],
+      "panels": [
+        {
+          "id": "p01",
+          "shot": "medium",
+          "angle": "eye",
+          "composition": "门廊全景",
+          "action": "推门",
+          "expression": "警惕",
+          "characters": [
+            {
+              "id": "lin_wan",
+              "outfit": "school_uniform",
+              "expression": "警惕"
+            }
+          ],
+          "dialogue": [],
+          "sfx": [],
+          "palette": "冷灰蓝，暖光渐强",
+          "lighting": "手电与门缝光",
+          "continuity": "右手持手机，左手开门",
+          "art": "art/panels/ch001-p002-p01.png"
+        },
+        {
+          "id": "p02",
+          "shot": "close",
+          "angle": "high",
+          "composition": "钥匙串插入锁孔",
+          "action": "拧钥匙",
+          "expression": "紧张",
+          "characters": [
+            {
+              "id": "lin_wan",
+              "outfit": "school_uniform",
+              "expression": "紧张"
+            }
+          ],
+          "dialogue": [
+            {
+              "speaker": "lin_wan",
+              "text": "谁？",
+              "kind": "speech",
+              "anchor": "tl",
+              "tail": [
+                0.5,
+                0.7
+              ]
+            }
+          ],
+          "sfx": [
+            "咔哒"
+          ],
+          "palette": "冷灰蓝，暖光渐强",
+          "lighting": "手电与门缝光",
+          "continuity": "右手持手机，左手开门",
+          "art": "art/panels/ch001-p002-p02.png"
+        },
+        {
+          "id": "p03",
+          "shot": "extreme_close",
+          "angle": "eye",
+          "composition": "手指停住",
+          "action": "停顿",
+          "expression": "迟疑",
+          "characters": [
+            {
+              "id": "lin_wan",
+              "outfit": "school_uniform",
+              "expression": "迟疑"
+            }
+          ],
+          "dialogue": [],
+          "sfx": [],
+          "palette": "冷灰蓝，暖光渐强",
+          "lighting": "手电与门缝光",
+          "continuity": "右手持手机，左手开门",
+          "art": "art/panels/ch001-p002-p03.png"
+        },
+        {
+          "id": "p04",
+          "shot": "wide",
+          "angle": "low",
+          "composition": "楼梯口水痕",
+          "action": "向下看",
+          "expression": "不安",
+          "characters": [
+            {
+              "id": "lin_wan",
+              "outfit": "school_uniform",
+              "expression": "不安"
+            }
+          ],
+          "dialogue": [
+            {
+              "speaker": "narrator",
+              "text": "地下室的门虚掩着。",
+              "kind": "narration",
+              "anchor": "bc"
+            }
+          ],
+          "sfx": [],
+          "palette": "冷灰蓝，暖光渐强",
+          "lighting": "手电与门缝光",
+          "continuity": "右手持手机，左手开门",
+          "art": "art/panels/ch001-p002-p04.png"
+        },
+        {
+          "id": "p05",
+          "shot": "medium_close",
+          "angle": "eye",
+          "composition": "地下室门缝暖光",
+          "action": "推开门",
+          "expression": "震动",
+          "characters": [
+            {
+              "id": "lin_wan",
+              "outfit": "school_uniform",
+              "expression": "震动"
+            }
+          ],
+          "dialogue": [
+            {
+              "speaker": "lin_wan",
+              "text": "……妈？",
+              "kind": "thought",
+              "anchor": "tr",
+              "tail": [
+                0.55,
+                0.75
+              ]
+            }
+          ],
+          "sfx": [],
+          "palette": "冷灰蓝，暖光渐强",
+          "lighting": "手电与门缝光",
+          "continuity": "右手持手机，左手开门",
+          "art": "art/panels/ch001-p002-p05.png"
+        }
+      ]
+    }
+  ]
+}

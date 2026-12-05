@@ -1,0 +1,38 @@
+{
+  "chapter": 1,
+  "title": "第一章标题",
+  "source_chapters": [1],
+  "summary": "本章叙事任务：谁想要什么、阻力、不可逆变化、章末钩子。",
+  "must_keep": ["关键台词", "关键动作"],
+  "adaptation_notes": [],
+  "pages": [
+    {
+      "page": 1,
+      "type": "standard",
+      "layout": "tier_1_2",
+      "scene": "地点，时间，天气",
+      "time": "夜",
+      "location": "location_id",
+      "characters": ["character_id"],
+      "panels": [
+        {
+          "id": "p01",
+          "shot": "wide",
+          "angle": "eye",
+          "composition": "主体位置、前中后景、视觉中心、气泡留白方向",
+          "action": "一个动作阶段",
+          "expression": "情绪",
+          "characters": [
+            {"id": "character_id", "outfit": "default", "expression": "情绪"}
+          ],
+          "dialogue": [],
+          "sfx": [],
+          "palette": "主色/辅色/强调色",
+          "lighting": "主光方向、冷暖、阴影",
+          "continuity": "与上一格/上一页的空间、服装、道具连续性",
+          "art": "art/panels/ch001-p001-p01.png"
+        }
+      ]
+    }
+  ]
+}

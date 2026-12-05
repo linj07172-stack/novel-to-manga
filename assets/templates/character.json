@@ -1,0 +1,45 @@
+{
+  "id": "replace_me",
+  "name": "待命名",
+  "aliases": [],
+  "role": "supporting",
+  "tier": "A",
+  "first_appearance": {"chapter": 1, "scene": ""},
+  "evidence": {
+    "explicit": [],
+    "inferred": [],
+    "unknown": []
+  },
+  "visual": {
+    "age_range": "",
+    "gender": "",
+    "face": "",
+    "skin": "",
+    "eyes": "",
+    "hair": "",
+    "build": "",
+    "height_cm": null,
+    "accessories": [],
+    "marks": [],
+    "palette": [],
+    "expressions": [],
+    "outfits": [
+      {
+        "id": "default",
+        "name": "默认服装",
+        "desc": "",
+        "chapters": [1],
+        "reason": "首次出场"
+      }
+    ]
+  },
+  "consistency_token": "",
+  "refs": {
+    "sheet": "",
+    "face": "",
+    "outfits": {}
+  },
+  "approved": false,
+  "version": 1,
+  "notes": ""
+}

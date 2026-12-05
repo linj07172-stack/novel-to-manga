@@ -1,0 +1,25 @@
+{
+  "chunks": [
+    {
+      "chapter": 1,
+      "start": 0,
+      "end": 103,
+      "id": "chunk-0001",
+      "chars": 103
+    },
+    {
+      "chapter": 2,
+      "start": 0,
+      "end": 133,
+      "id": "chunk-0002",
+      "chars": 133
+    }
+  ],
+  "next_chunk": 2,
+  "completed": [
+    "chunk-0001",
+    "chunk-0002"
+  ],
+  "complete": true,
+  "updated_at": "2026-12-02T18:18:30+08:00"
+}

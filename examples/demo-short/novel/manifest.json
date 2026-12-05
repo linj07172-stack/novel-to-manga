@@ -1,0 +1,24 @@
+{
+  "source_file": "novel/source.txt",
+  "source_name": "sample.txt",
+  "source_sha256": "09806092b41bbedb35eefe8714e68960773b3b77dda50e295092168b036bf1d3",
+  "chars": 254,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "第一章 雨夜",
+      "file": "novel/chapters/chapter-001.txt",
+      "chars": 103,
+      "sha256": "38c18fa09cd24f52f3611bfb1309466af552c1ce6ff008b18965c4db1c250efe"
+    },
+    {
+      "number": 2,
+      "title": "第二章 地下室",
+      "file": "novel/chapters/chapter-002.txt",
+      "chars": 133,
+      "sha256": "16ffe55ec5449c8749ff9e9a8b9d6e5a3cffe4e8bc4c028d4e74f05f099cdbe0"
+    }
+  ],
+  "created_at": "2026-12-02T18:18:27+08:00",
+  "extractor": "txt"
+}

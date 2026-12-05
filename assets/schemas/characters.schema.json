@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-to-manga.local/schemas/characters.schema.json",
+  "title": "Novel to Manga characters",
+  "type": "object",
+  "required": ["characters"],
+  "properties": {
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "role", "tier", "visual", "consistency_token", "approved"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+          "name": {"type": "string", "minLength": 1},
+          "aliases": {"type": "array", "items": {"type": "string"}},
+          "role": {"type": "string"},
+          "tier": {"enum": ["S", "A", "B", "C"]},
+          "first_appearance": {
+            "type": "object",
+            "properties": {"chapter": {"type": "integer"}, "scene": {"type": "string"}}
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "explicit": {"type": "array", "items": {"type": "string"}},
+              "inferred": {"type": "array", "items": {"type": "string"}},
+              "unknown": {"type": "array", "items": {"type": "string"}}
+            }
+          },
+          "visual": {
+            "type": "object",
+            "required": ["age_range", "face", "hair", "eyes", "build", "outfits"],
+            "properties": {
+              "age_range": {"type": "string"},
+              "gender": {"type": "string"},
+              "face": {"type": "string"},
+              "skin": {"type": "string"},
+              "eyes": {"type": "string"},
+              "hair": {"type": "string"},
+              "build": {"type": "string"},
+              "height_cm": {"type": ["integer", "null"]},
+              "accessories": {"type": "array", "items": {"type": "string"}},
+              "marks": {"type": "array", "items": {"type": "string"}},
+              "palette": {"type": "array", "items": {"type": "string"}},
+              "expressions": {"type": "array", "items": {"type": "string"}},
+              "outfits": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": ["id", "name", "desc", "chapters", "reason"],
+                  "properties": {
+                    "id": {"type": "string"},
+                    "name": {"type": "string"},
+                    "desc": {"type": "string"},
+                    "chapters": {"type": "array", "items": {"type": "integer"}},
+                    "reason": {"type": "string"}
+                  }
+                }
+              }
+            }
+          },
+          "consistency_token": {"type": "string"},
+          "refs": {
+            "type": "object",
+            "properties": {
+              "sheet": {"type": "string"},
+              "face": {"type": "string"},
+              "outfits": {"type": "object", "additionalProperties": {"type": "string"}}
+            }
+          },
+          "approved": {"type": "boolean"},
+          "version": {"type": "integer"},
+          "notes": {"type": "string"}
+        }
+      }
+    }
+  }
+}

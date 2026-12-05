@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-to-manga.local/schemas/project.schema.json",
+  "title": "Novel to Manga project",
+  "type": "object",
+  "required": ["schema_version", "title", "spec", "source", "reading", "production"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "title": {"type": "string"},
+    "author": {"type": "string"},
+    "created_at": {"type": "string"},
+    "updated_at": {"type": "string"},
+    "spec": {
+      "type": "object",
+      "required": ["trim", "width_mm", "height_mm", "dpi", "direction", "color"],
+      "properties": {
+        "trim": {"type": "string"},
+        "width_mm": {"type": "number"},
+        "height_mm": {"type": "number"},
+        "dpi": {"type": "integer"},
+        "direction": {"enum": ["ltr", "rtl"]},
+        "color": {"const": "full"},
+        "style": {"type": "string"},
+        "margin_px": {"type": "integer"},
+        "gutter_px": {"type": "integer"}
+      }
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "file": {"type": "string"},
+        "sha256": {"type": "string"},
+        "chars": {"type": "integer"},
+        "chapters": {"type": "integer"}
+      }
+    },
+    "reading": {
+      "type": "object",
+      "properties": {
+        "chunks_total": {"type": "integer"},
+        "next_chunk": {"type": "integer"},
+        "complete": {"type": "boolean"}
+      }
+    },
+    "production": {
+      "type": "object",
+      "properties": {
+        "current_chapter": {"type": "integer"},
+        "current_page": {"type": "integer"},
+        "pages_planned": {"type": "integer"},
+        "pages_rendered": {"type": "integer"},
+        "pages_qc": {"type": "integer"}
+      }
+    },
+    "image_backend": {
+      "type": "object",
+      "properties": {
+        "mode": {"enum": ["native_jimeng", "external_api", "manual"]},
+        "model": {"type": "string"},
+        "note": {"type": "string"}
+      }
+    }
+  }
+}

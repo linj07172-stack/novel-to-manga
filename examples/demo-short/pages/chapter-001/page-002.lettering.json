@@ -1,0 +1,143 @@
+{
+  "issues": [],
+  "balloons": [
+    {
+      "text": "谁？",
+      "kind": "speech",
+      "speaker": "lin_wan",
+      "box": [
+        132,
+        993,
+        145,
+        114
+      ],
+      "tail": [
+        362,
+        1434
+      ],
+      "anchor": "tl",
+      "overflow": false,
+      "overlap": false,
+      "font_px": 36,
+      "lines": [
+        "谁？"
+      ]
+    },
+    {
+      "text": "地下室的门虚掩着。",
+      "kind": "narration",
+      "speaker": "narrator",
+      "box": [
+        1202,
+        1528,
+        366,
+        89
+      ],
+      "tail": null,
+      "anchor": "bc",
+      "overflow": false,
+      "overlap": false,
+      "font_px": 34,
+      "lines": [
+        "地下室的门虚掩着。"
+      ]
+    },
+    {
+      "text": "……妈？",
+      "kind": "thought",
+      "speaker": "lin_wan",
+      "box": [
+        1374,
+        1681,
+        242,
+        117
+      ],
+      "tail": [
+        949,
+        2187
+      ],
+      "anchor": "tr",
+      "overflow": false,
+      "overlap": false,
+      "font_px": 36,
+      "lines": [
+        "……妈？"
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "box": [
+        120,
+        120,
+        1508,
+        821
+      ],
+      "art": "art/panels/ch001-p002-p01.png",
+      "placeholder": false,
+      "sfx": []
+    },
+    {
+      "id": "p02",
+      "box": [
+        120,
+        981,
+        485,
+        648
+      ],
+      "art": "art/panels/ch001-p002-p02.png",
+      "placeholder": false,
+      "sfx": [
+        {
+          "text": "咔哒",
+          "box": [
+            294,
+            1220,
+            106,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p03",
+      "box": [
+        632,
+        981,
+        485,
+        648
+      ],
+      "art": "art/panels/ch001-p002-p03.png",
+      "placeholder": false,
+      "sfx": []
+    },
+    {
+      "id": "p04",
+      "box": [
+        1143,
+        981,
+        485,
+        648
+      ],
+      "art": "art/panels/ch001-p002-p04.png",
+      "placeholder": false,
+      "sfx": []
+    },
+    {
+      "id": "p05",
+      "box": [
+        120,
+        1669,
+        1508,
+        691
+      ],
+      "art": "art/panels/ch001-p002-p05.png",
+      "placeholder": false,
+      "sfx": []
+    }
+  ],
+  "chapter": 1,
+  "page": 2,
+  "rendered_at": "2026-12-02T18:25:38+08:00"
+}

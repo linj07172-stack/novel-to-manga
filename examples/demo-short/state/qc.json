@@ -1,0 +1,21 @@
+{
+  "pages": {
+    "001:001": {
+      "status": "pass",
+      "auto_status": "auto_pass",
+      "issues": [],
+      "checked_at": "2026-12-02T18:28:50+08:00",
+      "human_approved_at": "2026-12-02T18:20:07+08:00",
+      "human_notes": "自动流程测试页，非最终画稿"
+    },
+    "001:002": {
+      "status": "pass",
+      "auto_status": "auto_pass",
+      "issues": [],
+      "checked_at": "2026-12-02T18:28:50+08:00",
+      "human_approved_at": "2026-12-02T18:20:07+08:00",
+      "human_notes": "自动流程测试页，非最终画稿"
+    }
+  },
+  "updated_at": "2026-12-02T18:28:50+08:00"
+}

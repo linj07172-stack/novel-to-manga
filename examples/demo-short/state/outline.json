@@ -1,0 +1,22 @@
+{
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "雨夜",
+      "source_chapters": [
+        1,
+        2
+      ],
+      "summary": "林晚雨夜回家，发现铜钥匙失踪；她进入地下室，看见母亲与陌生男人的旧照片。",
+      "page_target": 2,
+      "emotional_beat": "不安→发现→更大的疑问",
+      "must_keep": [
+        "铜钥匙不见了",
+        "别去地下室",
+        "旧照片里的陌生男人"
+      ],
+      "adaptation_notes": [],
+      "status": "scripted"
+    }
+  ]
+}

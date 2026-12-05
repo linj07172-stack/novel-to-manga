@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-to-manga.local/schemas/storyboard.schema.json",
+  "title": "Novel to Manga chapter storyboard",
+  "type": "object",
+  "required": ["chapter", "title", "source_chapters", "summary", "pages"],
+  "additionalProperties": true,
+  "properties": {
+    "chapter": {"type": "integer", "minimum": 1},
+    "title": {"type": "string", "minLength": 1},
+    "source_chapters": {"type": "array", "items": {"type": "integer", "minimum": 1}},
+    "summary": {"type": "string"},
+    "must_keep": {"type": "array", "items": {"type": "string"}},
+    "adaptation_notes": {"type": "array", "items": {"type": "string"}},
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/page"}
+    }
+  },
+  "$defs": {
+    "page": {
+      "type": "object",
+      "required": ["page", "type", "layout", "panels"],
+      "additionalProperties": true,
+      "properties": {
+        "page": {"type": "integer", "minimum": 1},
+        "type": {"enum": ["standard", "splash", "spread", "chapter_title", "silent", "cover"]},
+        "layout": {"type": "string"},
+        "scene": {"type": "string"},
+        "time": {"type": "string"},
+        "location": {"type": "string"},
+        "characters": {"type": "array", "items": {"type": "string"}},
+        "spread_group": {"type": "string"},
+        "spread_side": {"enum": ["left", "right"]},
+        "spread_art": {"type": "string"},
+        "panels": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/panel"}
+        }
+      }
+    },
+    "panel": {
+      "type": "object",
+      "required": ["id", "shot", "angle", "composition", "action", "characters", "dialogue"],
+      "additionalProperties": true,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
+        "rect": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {"type": "number", "minimum": 0, "maximum": 1}
+        },
+        "shot": {"enum": ["extreme_wide", "wide", "full", "medium", "medium_close", "close", "extreme_close"]},
+        "angle": {"enum": ["eye", "low", "high", "birds", "over_shoulder", "dutch", "pov"]},
+        "composition": {"type": "string"},
+        "action": {"type": "string"},
+        "expression": {"type": "string"},
+        "characters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id"],
+            "properties": {
+              "id": {"type": "string"},
+              "outfit": {"type": "string"},
+              "expression": {"type": "string"}
+            }
+          }
+        },
+        "dialogue": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["speaker", "text"],
+            "properties": {
+              "speaker": {"type": "string"},
+              "text": {"type": "string", "minLength": 1},
+              "kind": {"enum": ["speech", "thought", "narration", "shout", "sfx"]},
+              "anchor": {},
+              "tail": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {"type": "number", "minimum": 0, "maximum": 1}
+              }
+            }
+          }
+        },
+        "sfx": {"type": "array", "items": {"type": "string"}},
+        "palette": {"type": "string"},
+        "lighting": {"type": "string"},
+        "continuity": {"type": "string"},
+        "art": {"type": "string"},
+        "border": {"type": "boolean"},
+        "bleed": {"type": "boolean"}
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "style_name": "现代彩色少年漫画",
+  "line": "干净有力的黑色线稿，外轮廓略粗，内部线细",
+  "color": "赛璐璐分色加柔和渐变，肤色自然，头发有高光层次",
+  "lighting": "电影式主光，明确冷暖对比，夜景保留肤色",
+  "background": "精细透视，材质清楚，与人物同一光源",
+  "eyes": "日式商业漫画眼睛，虹膜2-3层色阶，高光位置统一",
+  "forbidden": ["写实照片", "3D渲染", "欧美超英厚涂", "文字", "水印"],
+  "palette": {
+    "ink": "#161616",
+    "paper": "#F7F4EC",
+    "skin_shadow": "#C98F7A",
+    "night_blue": "#1E2A44",
+    "warm_lamp": "#F2B45C",
+    "blood": "#8E1F24"
+  },
+  "typography": {
+    "dialogue_font": "",
+    "narration_font": "",
+    "sfx_font": "",
+    "dialogue_px": 36,
+    "min_px": 26
+  },
+  "approved": false
+}

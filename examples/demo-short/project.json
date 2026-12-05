@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "title": "雨夜（演示）",
+  "author": "Novel to Manga Demo",
+  "slug": "yuye-demo",
+  "created_at": "2026-12-02T18:18:27+08:00",
+  "updated_at": "2026-12-02T18:28:50+08:00",
+  "spec": {
+    "trim": "A5",
+    "width_mm": 148.0,
+    "height_mm": 210.0,
+    "dpi": 300,
+    "direction": "ltr",
+    "color": "full",
+    "style": "日式商业漫画线条 + 现代全彩赛璐璐上色",
+    "margin_px": 120,
+    "gutter_px": 18
+  },
+  "source": {
+    "file": "novel/source.txt",
+    "sha256": "09806092b41bbedb35eefe8714e68960773b3b77dda50e295092168b036bf1d3",
+    "chars": 254,
+    "chapters": 2
+  },
+  "reading": {
+    "chunks_total": 2,
+    "next_chunk": 2,
+    "complete": true
+  },
+  "production": {
+    "current_chapter": 1,
+    "current_page": 2,
+    "pages_planned": 2,
+    "pages_rendered": 2,
+    "pages_qc": 2
+  },
+  "image_backend": {
+    "mode": "native_jimeng",
+    "model": "Seedream 4.0",
+    "note": "豆包工作即梦插件；或手动导入"
+  },
+  "version": "1.0.0"
+}

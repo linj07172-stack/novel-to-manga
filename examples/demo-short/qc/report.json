@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-02T18:28:50+08:00",
+  "chapter": null,
+  "fails": [],
+  "warns": [],
+  "pages": [
+    {
+      "chapter": 1,
+      "page": 1,
+      "issues": [],
+      "status": "pass",
+      "balloons": 2,
+      "dialogue_chars": 18
+    },
+    {
+      "chapter": 1,
+      "page": 2,
+      "issues": [],
+      "status": "pass",
+      "balloons": 3,
+      "dialogue_chars": 15
+    }
+  ],
+  "strict": false
+}

@@ -1,0 +1,107 @@
+{
+  "issues": [],
+  "balloons": [
+    {
+      "text": "……铜钥匙呢？",
+      "kind": "speech",
+      "speaker": "lin_wan",
+      "box": [
+        455,
+        1228,
+        393,
+        114
+      ],
+      "tail": [
+        578,
+        2039
+      ],
+      "anchor": "tr",
+      "overflow": false,
+      "overlap": false,
+      "font_px": 36,
+      "lines": [
+        "……铜钥匙呢？"
+      ]
+    },
+    {
+      "text": "母亲说过：别去地下室。",
+      "kind": "narration",
+      "speaker": "narrator",
+      "box": [
+        900,
+        1228,
+        456,
+        92
+      ],
+      "tail": null,
+      "anchor": "tl",
+      "overflow": false,
+      "overlap": false,
+      "font_px": 36,
+      "lines": [
+        "母亲说过：别去地下室。"
+      ]
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "box": [
+        120,
+        120,
+        1508,
+        1056
+      ],
+      "art": "art/panels/ch001-p001-p01.png",
+      "placeholder": false,
+      "sfx": [
+        {
+          "text": "哗——",
+          "box": [
+            240,
+            246,
+            227,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "box": [
+        120,
+        1216,
+        740,
+        1144
+      ],
+      "art": "art/panels/ch001-p001-p02.png",
+      "placeholder": false,
+      "sfx": []
+    },
+    {
+      "id": "p03",
+      "box": [
+        888,
+        1216,
+        740,
+        1144
+      ],
+      "art": "art/panels/ch001-p001-p03.png",
+      "placeholder": false,
+      "sfx": [
+        {
+          "text": "吱——",
+          "box": [
+            1361,
+            1353,
+            183,
+            64
+          ]
+        }
+      ]
+    }
+  ],
+  "chapter": 1,
+  "page": 1,
+  "rendered_at": "2026-12-02T18:25:37+08:00"
+}

@@ -1,0 +1,28 @@
+{
+  "page": 1,
+  "type": "standard",
+  "layout": "tier_1_2",
+  "scene": "地点，时间，天气",
+  "time": "夜",
+  "location": "location_id",
+  "characters": ["character_id"],
+  "panels": [
+    {
+      "id": "p01",
+      "shot": "wide",
+      "angle": "eye",
+      "composition": "",
+      "action": "",
+      "expression": "",
+      "characters": [{"id": "character_id", "outfit": "default", "expression": ""}],
+      "dialogue": [
+        {"speaker": "character_id", "text": "对白不超过28字", "kind": "speech", "anchor": "tr"}
+      ],
+      "sfx": [],
+      "palette": "",
+      "lighting": "",
+      "continuity": "",
+      "art": "art/panels/ch001-p001-p01.png"
+    }
+  ]
+}

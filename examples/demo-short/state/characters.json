@@ -1,0 +1,73 @@
+{
+  "characters": [
+    {
+      "id": "lin_wan",
+      "name": "林晚",
+      "aliases": [],
+      "role": "protagonist",
+      "tier": "S",
+      "first_appearance": {
+        "chapter": 1,
+        "scene": ""
+      },
+      "evidence": {
+        "explicit": [],
+        "inferred": [],
+        "unknown": []
+      },
+      "visual": {
+        "age_range": "16-18",
+        "gender": "female",
+        "face": "鹅蛋脸偏瘦，下颌线清晰",
+        "skin": "冷白皮",
+        "eyes": "深棕色，眼尾微垂",
+        "hair": "黑色齐肩，中分，发尾微卷",
+        "build": "纤细，肩窄",
+        "height_cm": 165,
+        "accessories": [
+          "左耳银色小钉"
+        ],
+        "marks": [
+          "右手虎口浅疤"
+        ],
+        "palette": [],
+        "expressions": [
+          "警惕",
+          "疲惫",
+          "强撑镇定"
+        ],
+        "outfits": [
+          {
+            "id": "school_uniform",
+            "name": "深蓝校服",
+            "desc": "深蓝外套、白衬衫、灰裙、黑皮鞋",
+            "chapters": [
+              1,
+              2
+            ],
+            "reason": "日常/学校"
+          },
+          {
+            "id": "rain_coat",
+            "name": "米色雨衣",
+            "desc": "透明米色雨衣，内搭校服",
+            "chapters": [
+              1
+            ],
+            "reason": "雨夜回家"
+          }
+        ]
+      },
+      "consistency_token": "林晚，17岁亚洲少女，鹅蛋脸偏瘦，冷白皮，黑发齐肩中分微卷、深棕瞳，纤细中等身高，左耳银色小钉，右手虎口浅疤",
+      "refs": {
+        "sheet": "art/characters/lin_wan/sheet.png",
+        "face": "",
+        "outfits": {}
+      },
+      "approved": true,
+      "version": 1,
+      "notes": "",
+      "approved_at": "2026-12-02T18:18:43+08:00"
+    }
+  ]
+}

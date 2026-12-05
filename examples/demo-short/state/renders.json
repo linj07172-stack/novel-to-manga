@@ -1,0 +1,29 @@
+{
+  "pages": {
+    "001:001": {
+      "chapter": 1,
+      "page": 1,
+      "path": "pages/chapter-001/page-001.png",
+      "placeholder": false,
+      "missing_art": false,
+      "issues": [],
+      "width": 1748,
+      "height": 2480,
+      "rendered_at": "2026-12-02T18:25:37+08:00",
+      "sha256": "d80bdb69839c955ff98c251940dc392dad5d67febf94de949a43e35c688af2c6"
+    },
+    "001:002": {
+      "chapter": 1,
+      "page": 2,
+      "path": "pages/chapter-001/page-002.png",
+      "placeholder": false,
+      "missing_art": false,
+      "issues": [],
+      "width": 1748,
+      "height": 2480,
+      "rendered_at": "2026-12-02T18:25:38+08:00",
+      "sha256": "f836c7650da6f0422f2a7a132b3857cee2c19fb21da3fa1eaa86377aaa7d0cbf"
+    }
+  },
+  "updated_at": "2026-12-02T18:25:38+08:00"
+}
