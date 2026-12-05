@@ -89,4 +89,4 @@ Ten scenarios: short-story end-to-end, 14-character long cast, multi-shot battle
 
 ## License
 
-Code is MIT. Fonts, image models, source novels and generated pages remain the user's responsibility.
+Code is MIT (see `LICENSE`). The license covers this repository's code and docs only — it grants no rights to any novel, font, character design, generated page or third-party model. Fonts, image models, source novels and generated pages remain the user's responsibility, and commercial use needs its own copyright and platform review.

@@ -12,6 +12,7 @@
 
 ### Fixed
 
+- `LICENSE` 去掉末尾自定义附注（GitHub 因此识别不出 MIT），许可范围说明移到 README
 - `tests/helpers.py` 不再写死 Android 字体路径，改用 `FontManager` 自动发现，测试可以在 Linux CI / macOS / Windows 上跑
 
 ## [1.0.0] — 2026-12-02
